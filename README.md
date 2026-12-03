@@ -9,48 +9,6 @@ Bu proje, C# ve .NET Windows Forms (WinForms) teknolojileri kullanılarak geliş
 * **Matematiksel İşlem Modülleri (`frmToplam` & `foormToplam`):** Kullanıcıdan alınan sayısal verilerin doğrulanması, toplanması ve sonucun arayüzde anlık olarak hesaplanıp gösterilmesi.
 * **Olay Güdümlü Programlama (Event-Driven):** Form yaşam döngüsü olayları, buton tıklamaları ve kullanıcı etkileşimlerine dayalı temiz C# kod yapısı.
 
-## 📂 Proje Dizin Yapısı
-
-```text
-HelloWindowsApp-main/
-│
-├── Sube2.HelloWindowsApp.slnx              # Visual Studio Çözüm (Solution) dosyası
-├── .gitattributes                          # Git nitelik ayarları
-├── .gitignore                              # Git tarafından yoksayılacak dosya kuralları
-│
-└── Sube2.HelloWindowsApp/                  # Ana proje dizini
-    ├── Sube2.HelloWindowsApp.csproj        # Proje yapılandırma ve .NET hedef sürüm dosyası
-    ├── Program.cs                          # Uygulamanın ana giriş noktası (Main metodu)
-    │
-    ├── Form1.cs                            # Temel uygulama formu iş mantığı kodları
-    ├── Form1.Designer.cs                   # Temel uygulama formu tasarım arayüzü
-    ├── Form1.resx                          # Temel uygulama formu kaynak dosyası
-    │
-    ├── frmBaslangic.cs                     # Başlangıç/ana menü formu iş mantığı
-    ├── frmBaslangic.Designer.cs            # Başlangıç/ana menü formu tasarım kodları
-    ├── frmBaslangic.resx                   # Başlangıç/ana menü formu kaynak dosyası
-    │
-    ├── frmGiris.cs                         # Kullanıcı giriş ekranı iş mantığı
-    ├── frmGiris.Designer.cs                # Kullanıcı giriş ekranı tasarım kodları
-    ├── frmGiris.resx                       # Kullanıcı giriş ekranı kaynak dosyası
-    │
-    ├── frmAcilan.cs                        # Diğer formlardan tetiklenen alt pencere iş mantığı
-    ├── frmAcilan.Designer.cs               # Alt pencere tasarım kodları
-    ├── frmAcilan.resx                      # Alt pencere kaynak dosyası
-    │
-    ├── frmKacanButon.cs                    # Fare imlecinden kaçan buton oyunu/uygulaması kodları
-    ├── frmKacanButon.Designer.cs           # Kaçan buton formu tasarım kodları
-    ├── frmKacanButon.resx                  # Kaçan buton formu kaynak dosyası
-    │
-    ├── frmToplam.cs                        # Toplama işlemi formu iş mantığı
-    ├── frmToplam.Designer.cs               # Toplama işlemi formu tasarım kodları
-    ├── frmToplam.resx                      # Toplama işlemi formu kaynak dosyası
-    │
-    ├── foormToplam.cs                      # Alternatif/deneme toplama formu kodları
-    ├── foormToplam.Designer.cs             # Alternatif/deneme toplama formu tasarım kodları
-    └── foormToplam.resx                    # Alternatif/deneme toplama formu kaynak dosyası
-```
-
 ## 🛠️ Gereksinimler
 
 Projeyi derlemek ve çalıştırmak için sisteminizde aşağıdakilerin kurulu olması gerekmektedir:
